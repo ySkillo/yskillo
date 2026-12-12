@@ -31,10 +31,6 @@ Gosto de construir produtos de ponta a ponta — da modelagem do banco e da API 
     <td>Análise e Desenvolvimento de Sistemas — <b>SPTech</b> · Técnico em Desenvolvimento de Sistemas — <b>Etec Guaianases</b></td>
   </tr>
   <tr>
-    <td><b>Estudando</b></td>
-    <td>Clean Architecture, mensageria com RabbitMQ e cloud na AWS</td>
-  </tr>
-  <tr>
     <td><b>Aberto a</b></td>
     <td>Oportunidades e colaborações em projetos backend e full-stack</td>
   </tr>
